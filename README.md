@@ -2,7 +2,7 @@
 
 **Any car that lives in Home Assistant, presented to a stock TeslaMate as a Tesla.**
 
-[![Tests](https://github.com/shanehughes-ui/ha-teslamate-bridge/actions/workflows/test.yml/badge.svg)](https://github.com/shanehughes-ui/ha-teslamate-bridge/actions/workflows/test.yml)
+[![Tests](https://github.com/sh-projects-max1/ha-teslamate-bridge/actions/workflows/test.yml/badge.svg)](https://github.com/sh-projects-max1/ha-teslamate-bridge/actions/workflows/test.yml)
 
 TeslaMate gives Tesla owners something no other EV logger does well: Grafana
 dashboards, per-drive route maps, a real SQL history and long-horizon battery
@@ -76,7 +76,7 @@ telemetry. Each is a pure, tested function in `bridge/sanitise.py`.
   constant and TeslaMate's `updates` table stays empty — that is correct.
 - **Charge energy is read, not recomputed.** `charge_energy_added` comes from the
   session-energy sensor of whatever already tracks charging in your Home Assistant (by
-  default the [EV Stats](https://github.com/shanehughes-ui/ha-ev-stats-integration)
+  default the [EV Stats](https://github.com/sh-projects-max1/ha-ev-stats-integration)
   integration). Two systems computing the same number will disagree.
 
 ## Install

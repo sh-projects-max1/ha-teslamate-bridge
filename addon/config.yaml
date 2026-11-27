@@ -4,7 +4,7 @@ slug: ha_teslamate_bridge
 description: >-
   Presents a car that lives in Home Assistant to a stock TeslaMate as a Tesla Owner API.
   Read-only: it can never send a command to the car.
-url: https://github.com/shanehughes-ui/ha-teslamate-bridge
+url: https://github.com/sh-projects-max1/ha-teslamate-bridge
 arch:
   - amd64
   - aarch64
